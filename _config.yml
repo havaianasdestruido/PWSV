@@ -3,8 +3,8 @@ title: "PWSV — Pato's WebSocket VST"
 email: "havaianasdestruido@gmail.com"
 description: >-
   High-performance, ultra-low latency WebSocket DAW telemetry and MIDI streaming VST3 & CLAP audio plugin suite built with JUCE 8.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://havaianasdestruido.github.io" # the base hostname & protocol for your site
+baseurl: "/PWSV" # production subpath on pato.is-a.dev (relative_url prefix)
+url: "https://pato.is-a.dev" # the base hostname & protocol for your site
 github_username: havaianasdestruido
 repository: havaianasdestruido/PWSV
 
