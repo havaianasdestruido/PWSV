@@ -5,8 +5,8 @@ const config = {
   tagline: "High-Performance WebSocket DAW Telemetry & MIDI Streaming VST3 / CLAP Plugin",
   favicon: "img/favicon.ico",
 
-  url: "https://havaianasdestruido.github.io",
-  baseUrl: "/docs/",
+  url: "https://pato.is-a.dev",
+  baseUrl: "/PWSV/docs/",
 
   organizationName: "havaianasdestruido",
   projectName: "PWSV",
@@ -50,11 +50,11 @@ const config = {
         logo: {
           alt: "PWSV Logo",
           src: "img/logo.svg",
-          href: "/docs/",
+          href: "/PWSV/docs/",
         },
         items: [
           {
-            href: "pathname:///",
+            href: "pathname:///PWSV/",
             label: "← Main Site",
             position: "left",
             target: "_self",
@@ -137,7 +137,7 @@ const config = {
             items: [
               {
                 label: "Main Landing Page",
-                href: "pathname:///",
+                href: "pathname:///PWSV/",
               },
               {
                 label: "GitHub Repository",
